@@ -341,7 +341,7 @@ publishDir = "docs"
         name = "一人称視点における動作記述からの6自由度物体操作軌道の生成"
         authors = "吉田 智哉, 栗田 修平, <u>西村 太一</u>, 森 信介"
         dest = "人工知能学会論文誌"
-        link = ""
+        link = "https://www.jstage.jst.go.jp/article/tjsai/41/6/41_41-6_E-Q11/_article/-char/ja/"
         blog_link = ""
 
     [[params.domestic_conference.paper]]
