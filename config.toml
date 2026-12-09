@@ -82,6 +82,14 @@ publishDir = "docs"
   
 [[params.preprint]]
     [[params.preprint.paper]]
+        name = "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR"
+        authors = "<u>Taichi Nishimura</u>, Murugan Rajenthiran, Clarence Dsouza, Amay Trivedi, Shota Nakada, Jihun Choi"
+        dest = "arXiv:2612.12661"
+        link = "https://arxiv.org/abs/2612.12661"
+        code_link = ""
+        blog_link = ""
+
+    [[params.preprint.paper]]
         name = "I-Parakeet: Integer-Only Conformer ASR on Mobile NPU"
         authors = "<u>Taichi Nishimura</u>"
         dest = "arXiv:2609.30846"
